@@ -1,0 +1,215 @@
+使用浏览器: C:\Program Files\Google\Chrome\Application\chrome.exe
+vite 已就绪
+打开首页（默认推演页）…
+环境: {
+  "wgpu": true,
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "hasDriftlab": true,
+  "engineKind": "cpu",
+  "records": 3,
+  "plots": 2,
+  "aircraft": 3
+}
+运行一致性自检（120 ticks, 40k）…
+自检结果: {
+  "consistent": true,
+  "checksumA": "6f88de6e2cc90",
+  "checksumB": "6f88de6e2cc90",
+  "engineKind": "cpu",
+  "ticks": 120
+}
+运行 200k 性能基准（40 ticks）…
+基准结果: {
+  "kind": "cpu",
+  "N": 200000,
+  "avgMs": 119.02499999925494,
+  "p95Ms": 123.90000000596046,
+  "maxMs": 130.89999997615814,
+  "samples": 40,
+  "passed16ms": false
+}
+截图 plots
+截图 aircraft
+截图 route
+截图 analysis
+截图 records
+截图 sim
+截图 analysis-alarm
+截图 analysis-calm
+推演页 HUD: {"hud":"引擎CPU 兼容雾滴200,000FPS11步耗时122.65mstick76推演时间3.8s风场3.2m/s 东","pill":"CPU 兼容引擎"}
+
+--- WebGPU/着色器相关日志 ---
+[error] [WebGPU] uncaptured error: Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[warn] Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[warn] [DriftLab] WebGPU 引擎初始化失败，回退 CPU 引擎： JSHandle@error
+[error] [WebGPU] uncaptured error: Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[warn] Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[warn] [DriftLab] WebGPU 引擎初始化失败，回退 CPU 引擎： JSHandle@error
+[error] [WebGPU] uncaptured error: Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[warn] Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[warn] [DriftLab] WebGPU 引擎初始化失败，回退 CPU 引擎： JSHandle@error
+[error] [WebGPU] uncaptured error: Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[warn] Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[warn] [DriftLab] WebGPU 引擎初始化失败，回退 CPU 引擎： JSHandle@error
+[error] [WebGPU] uncaptured error: Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[warn] Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[warn] [DriftLab] WebGPU 引擎初始化失败，回退 CPU 引擎： JSHandle@error
+
+--- 错误汇总 ---
+[WebGPU] uncaptured error: Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[WebGPU] uncaptured error: Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[WebGPU] uncaptured error: Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[WebGPU] uncaptured error: Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+[WebGPU] uncaptured error: Error while parsing WGSL: :59:36 error: cannot use access enumerant 'read' as value
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                   ^^^^
+
+:59:41 error: unresolved value 'only'
+@group(0) @binding(5) var<storage, read-only> terrain: array<f32>;
+                                        ^^^^
+
+
+ - While calling [Device].CreateShaderModule([ShaderModuleDescriptor ""drift-sim""]).
+
+
+报告已写入 scripts/shots/report.json

@@ -1,0 +1,29 @@
+{
+  "envInfo": {
+    "wgpu": true,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "hasDriftlab": true,
+    "engineKind": "webgpu",
+    "records": 3,
+    "plots": 2,
+    "aircraft": 3
+  },
+  "selfTest": {
+    "consistent": true,
+    "checksumA": "a6072bf542e92",
+    "checksumB": "a6072bf542e92",
+    "engineKind": "webgpu",
+    "ticks": 120
+  },
+  "bench": {
+    "kind": "webgpu",
+    "N": 200000,
+    "avgMs": 4.317500000447035,
+    "p95Ms": 7.199999988079071,
+    "maxMs": 8,
+    "samples": 40,
+    "passed16ms": true
+  },
+  "errorCount": 0,
+  "errors": []
+}

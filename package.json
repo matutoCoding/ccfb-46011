@@ -1,0 +1,29 @@
+{
+  "name": "driftlab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "植保无人机喷洒雾滴飘移推演系统 (TypeScript + WebGPU)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5180 --host 127.0.0.1",
+    "selftest": "tsx scripts/selftest.ts",
+    "gen-seed": "tsx scripts/gen-seed-records.ts",
+    "verify-browser": "node scripts/verify-browser.mjs",
+    "verify-flow": "node scripts/verify-flow.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "@types/three": "^0.169.0",
+    "@webgpu/types": "^0.1.51",
+    "puppeteer-core": "^23.10.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}

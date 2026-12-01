@@ -1,0 +1,40 @@
+{
+  "steps": [
+    {
+      "name": "推演页 WebGPU 引擎就绪",
+      "ok": true,
+      "extra": "引擎WebGPU Compute雾滴200,000FPS60步耗时0.10mstick106推演时间5.3s风场3.2m/s 东"
+    },
+    {
+      "name": "点击“完整推演并分析”",
+      "ok": true
+    },
+    {
+      "name": "完整推演完成并生成结果卡",
+      "ok": true,
+      "extra": "✓ 敏感区沉积均低于阈值"
+    },
+    {
+      "name": "保存作业记录到 IndexedDB",
+      "ok": true,
+      "extra": "records=4"
+    },
+    {
+      "name": "刷新后记录仍在（IndexedDB 持久化）",
+      "ok": true,
+      "extra": "records=4"
+    },
+    {
+      "name": "分析页渲染新记录（热图/指标/敏感区/曲线）",
+      "ok": true,
+      "extra": "{\"banner\":\"全部敏感区沉积低于阈值\",\"stats\":[\"99.7%\",\"41.1%\",\"1.396\",\"28947 / 28947\"],\"zones\":[\"东邻桑园（桑叶）\",\"南侧水稻田\"],\"hasChart\":true}"
+    },
+    {
+      "name": "实时调风滑块生效",
+      "ok": true,
+      "extra": "引擎WebGPU Compute雾滴200,000FPS70步耗时0.15mstick262推演时间13.1s风场8.5m/s 东"
+    }
+  ],
+  "pageErrors": [],
+  "ok": true
+}

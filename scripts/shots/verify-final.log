@@ -1,0 +1,47 @@
+使用浏览器: C:\Program Files\Google\Chrome\Application\chrome.exe
+vite 已就绪
+打开首页（默认推演页）…
+环境: {
+  "wgpu": true,
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "hasDriftlab": true,
+  "engineKind": "webgpu",
+  "records": 3,
+  "plots": 2,
+  "aircraft": 3
+}
+运行一致性自检（120 ticks, 40k）…
+自检结果: {
+  "consistent": true,
+  "checksumA": "a6072bf542e92",
+  "checksumB": "a6072bf542e92",
+  "engineKind": "webgpu",
+  "ticks": 120
+}
+运行 200k 性能基准（40 ticks）…
+基准结果: {
+  "kind": "webgpu",
+  "N": 200000,
+  "avgMs": 4.317500000447035,
+  "p95Ms": 7.199999988079071,
+  "maxMs": 8,
+  "samples": 40,
+  "passed16ms": true
+}
+截图 plots
+截图 aircraft
+截图 route
+截图 analysis
+截图 records
+截图 sim
+截图 analysis-alarm
+截图 analysis-calm
+推演页 HUD: {"hud":"引擎WebGPU Compute雾滴200,000FPS60步耗时0.08mstick542推演时间27.1s风场3.2m/s 东","pill":"WebGPU Compute"}
+
+--- WebGPU/着色器相关日志 ---
+(无)
+
+--- 错误汇总 ---
+(无控制台错误)
+
+报告已写入 scripts/shots/report.json
